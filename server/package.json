@@ -34,9 +34,9 @@
   "main": "index.js",
   "scripts": {
     "test": "npm run dev",
-    "start": "nodemon ./src/index.ts",
+    "start": "node init && nodemon ./src/index.ts",
     "client": "npm run start --prefix ../client",
-    "dev": "concurrently \"npm run start\" \"npm run client\""
+    "dev": "node init && concurrently \"npm run start\" \"npm run client\""
   },
   "keywords": [
     "todonode",
